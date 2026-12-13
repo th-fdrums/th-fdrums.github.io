@@ -266,6 +266,11 @@
             fbq('track', 'InitiateCheckout', {content_name: 'Clique para Google Play - Th-FDrums Player'});
           });
         });
+        document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+          link.addEventListener('click', function() {
+            fbq('track', 'Contact', {content_name: 'Clique WhatsApp - Th-FDrums Player'});
+          });
+        });
       });
     </script>
     <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2123447908302045&ev=PageView&noscript=1" alt="" /></noscript>
